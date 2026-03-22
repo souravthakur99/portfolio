@@ -1,0 +1,119 @@
+import { motion } from 'framer-motion';
+import { Typewriter } from 'react-simple-typewriter';
+import { FiArrowRight, FiDownload } from 'react-icons/fi';
+
+const Hero = () => {
+  return (
+    <section id="home" className="min-h-screen flex items-center justify-center pt-20 relative">
+      <div className="text-center z-10 max-w-4xl px-4">
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-lg md:text-xl text-[var(--color-primary)] font-medium mb-4"
+        >
+          Hi, my name is
+        </motion.p>
+        
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+          className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-4"
+        >
+          Sourav.
+        </motion.h1>
+        
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.6 }}
+          className="text-3xl md:text-5xl font-bold text-[var(--text-muted)] mb-8 h-[60px]"
+        >
+          I am a{' '}
+          <span className="text-[var(--text-color)]">
+            <Typewriter
+              words={['Full Stack Developer', 'Problem Solver', 'React Specialist']}
+              loop={0}
+              cursor
+              cursorStyle='_'
+              typeSpeed={70}
+              deleteSpeed={50}
+              delaySpeed={1500}
+            />
+          </span>
+        </motion.div>
+        
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.8 }}
+          className="text-lg md:text-xl text-[var(--text-muted)] max-w-2xl mx-auto mb-8 leading-relaxed"
+        >
+          I build premium, responsive, and performance-driven web applications 
+          that provide outstanding digital experiences. Constantly learning and evolving.
+        </motion.p>
+        
+        <motion.div
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5, delay: 0.9 }}
+          className="flex justify-center mb-12"
+        >
+          <div className="glass px-6 py-2 rounded-full border border-[var(--color-primary-dark)] text-[var(--color-primary)] font-bold tracking-wide shadow-[0_0_15px_rgba(170,59,255,0.2)]">
+            🎓 B.Tech CSE (LPU) | CGPA: 8.2
+          </div>
+        </motion.div>
+        
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 1 }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-6"
+        >
+          <a
+            href="#projects"
+            className="group relative inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white bg-[var(--color-primary)] rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hover:bg-[var(--color-primary-dark)] shadow-[0_0_20px_rgba(170,59,255,0.4)]"
+          >
+            <span className="mr-2">View Projects</span>
+            <FiArrowRight className="group-hover:translate-x-1 transition-transform" />
+          </a>
+          
+          <a
+            href="/souravcv_page-0001.jpg"
+            target="_blank"
+            className="group inline-flex items-center justify-center px-8 py-4 text-base font-bold text-[var(--text-color)] glass rounded-full overflow-hidden transition-all duration-300 hover:scale-105"
+          >
+            <span className="mr-2">Download Resume</span>
+            <FiDownload className="group-hover:-translate-y-1 transition-transform" />
+          </a>
+        </motion.div>
+      </div>
+
+      <motion.div 
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 2, duration: 1 }}
+        className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center"
+      >
+        <span className="text-sm font-medium tracking-widest text-[var(--text-muted)] mb-2 uppercase">Scroll</span>
+        <div className="w-[30px] h-[50px] rounded-full border-2 border-[var(--text-muted)] flex justify-center p-2">
+          <motion.div 
+            animate={{ 
+              y: [0, 15, 0],
+              opacity: [1, 0, 1]
+            }}
+            transition={{ 
+              duration: 1.5,
+              repeat: Infinity,
+              ease: "easeInOut"
+            }}
+            className="w-1.5 h-3 bg-[var(--color-primary)] rounded-full"
+          />
+        </div>
+      </motion.div>
+    </section>
+  );
+};
+
+export default Hero;
