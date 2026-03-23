@@ -37,7 +37,7 @@ const About = () => {
             Hello! I'm <span className="text-[var(--color-primary)] font-semibold">Sourav</span>, a passionate Full Stack Developer with a strong focus on building exception digital experiences. I enjoy taking complex problems and turning them into simple and beautiful interface designs.
           </p>
           <p>
-            My journey in software development started with a deep curiosity about how things work on the web. I honed my skills through rigorous programming and logic building at <span className="text-[var(--text-color)] font-medium">Lovely Professional University</span>, where I achieved a <span className="text-[var(--color-primary)] font-bold">CGPA of 8.2</span>. I am comfortable traversing the entire stack—from crafting pixel-perfect, interactive frontends using React to architecting secure backends with Spring Boot and Node.js.
+            My journey in software development started with a deep curiosity about how things work on the web. I honed my skills through rigorous programming and logic building at <span className="text-[var(--text-color)] font-medium">Lovely Professional University</span>, where I achieved a <span className="text-[var(--color-primary)] font-bold">CGPA of 8.28</span>. I am comfortable traversing the entire stack—from crafting pixel-perfect, interactive frontends using React to architecting secure backends with Spring Boot and Node.js.
           </p>
           <p>
             Whether I'm designing a RESTful API or creating smooth scroll animations with Framer Motion, I always strive for clean, maintainable code and exceptional user experiences.

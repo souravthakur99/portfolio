@@ -61,7 +61,7 @@ const Hero = () => {
           className="flex justify-center mb-12"
         >
           <div className="glass px-6 py-2 rounded-full border border-[var(--color-primary-dark)] text-[var(--color-primary)] font-bold tracking-wide shadow-[0_0_15px_rgba(170,59,255,0.2)]">
-            🎓 B.Tech CSE (LPU) | CGPA: 8.2
+            🎓 B.Tech CSE (LPU) | CGPA: 8.28
           </div>
         </motion.div>
         
