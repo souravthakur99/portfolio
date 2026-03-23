@@ -3,19 +3,9 @@ import SectionHeading from '../components/SectionHeading';
 
 const experiences = [
   {
-    role: 'Software Developer Intern',
-    company: 'Tech Corp',
-    date: 'Summer 2023',
-    description: [
-      'Collaborated with a team of 4 to design and implement a scalable REST API.',
-      'Optimized database queries in MySQL, improving data retrieval speeds by 30%.',
-      'Integrated third-party APIs for seamless data synchronization.',
-    ]
-  },
-  {
     role: 'Full Stack Development Training',
     company: 'Lovely Professional University (LPU)',
-    date: '2021 - 2024',
+    date: '2024 - 2027',
     description: [
       'Graduated with an excellent CGPA of 8.2.',
       'Mastered core concepts of Data Structures and Algorithms using Java and C++.',
@@ -68,11 +58,9 @@ const Experience = () => {
 
               {/* Content box */}
               <div className="w-full sm:w-5/12 ml-16 sm:ml-0">
-                <div className={`glass-card p-6 rounded-2xl shadow-lg relative ${index % 2 === 0 ? 'text-left' : 'sm:text-right text-left'
-                  }`}>
+                <div className="glass-card p-6 rounded-2xl shadow-lg relative text-left">
                   {/* Arrow for desktop */}
-                  <div className={`hidden sm:block absolute top-6 w-4 h-4 glass-card transform rotate-45 border-t-0 border-l-0 ${index % 2 === 0 ? '-left-2 border-b-0 border-r-0' : '-right-2 border-b border-r'
-                    }`}></div>
+                  <div className={`hidden sm:block absolute top-6 w-4 h-4 glass-card transform rotate-45 border-t-0 border-l-0 ${index % 2 === 0 ? '-left-2 border-b-0 border-r-0' : '-right-2 border-b border-r'}`}></div>
 
                   <span className="text-[var(--color-primary)] font-mono text-sm tracking-widest font-bold mb-2 inline-block">
                     {exp.date}
@@ -80,13 +68,10 @@ const Experience = () => {
                   <h3 className="text-xl font-bold text-[var(--text-color)] mb-1">{exp.role}</h3>
                   <h4 className="text-lg text-[var(--text-muted)] font-medium mb-4">{exp.company}</h4>
 
-                  <ul className={`text-[var(--text-muted)] text-sm space-y-2 list-none ${index % 2 === 0 ? 'pl-0' : 'sm:pr-0 pl-0'
-                    }`}>
+                  <ul className="text-[var(--text-muted)] text-sm space-y-2 list-none">
                     {exp.description.map((item, i) => (
-                      <li key={i} className="relative pl-5 sm:pl-0">
-                        {/* Custom bullet list logic can go here if needed */}
-                        <span className={`absolute top-1.5 w-1.5 h-1.5 rounded-full bg-[var(--color-primary)] ${index % 2 === 0 ? 'left-0' : 'left-0 sm:left-auto sm:-right-4'
-                          }`}></span>
+                      <li key={i} className="relative pl-5">
+                        <span className="absolute top-1.5 left-0 w-1.5 h-1.5 rounded-full bg-[var(--color-primary)]"></span>
                         {item}
                       </li>
                     ))}

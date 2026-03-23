@@ -18,6 +18,14 @@ const projects = [
     tags: ['React', 'Spring Boot', 'MySQL', 'Google Maps API'],
     github: 'https://github.com/souravthakur',
     demo: 'https://example.com',
+  },
+  {
+    title: 'Ping Pong Arcade Game',
+    description: 'A classic, interactive 2D Ping Pong game developed entirely from scratch. It features real-time physics collision detection, responsive keyboard event handling for dual players, and a custom rendering loop for fluid gameplay physics.',
+    image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80',
+    tags: ['Java', 'Swing', 'GUI', 'AWT'],
+    github: 'https://github.com/souravthakur',
+    demo: null,
   }
 ];
 
@@ -59,9 +67,7 @@ const Projects = () => {
               <p className="text-[var(--color-primary)] font-mono text-sm tracking-wide mb-2 uppercase">Featured Project</p>
               <h3 className="text-2xl md:text-3xl font-bold mb-4 text-[var(--text-color)]">{project.title}</h3>
               
-              <div className={`glass-card p-6 rounded-xl mb-6 relative z-20 shadow-xl ${
-                index % 2 !== 0 ? 'md:-mr-12 md:ml-0' : 'md:-ml-12 md:mr-0'
-              }`}>
+              <div className="glass-card p-6 rounded-xl mb-6 relative z-20 shadow-xl">
                 <p className="text-[var(--text-muted)] text-sm md:text-base leading-relaxed">
                   {project.description}
                 </p>

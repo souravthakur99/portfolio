@@ -11,16 +11,25 @@ const certifications = [
     image: '/nptel.jpg' // In Vite, files in public/ are accessed without the 'public/' prefix!
   },
   {
-    title: 'Spring Boot Microservices',
-    issuer: 'Udacity',
-    date: '2023',
-    link: '#',
+    title: 'Data Structures & Algorithms Using C++',
+    issuer: 'CipherSchools',
+    date: 'Aug 2024 - Nov 2024',
+    link: '/cipher.jpg',
+    image: '/cipher.jpg'
   },
   {
-    title: 'Advanced React Patterns',
-    issuer: 'Frontend Masters',
+    title: 'Mastering JAVA for App Development',
+    issuer: 'Lovely Professional University (HRDC)',
+    date: 'Jun 2025 - Jul 2025',
+    link: '/summer.jpg',
+    image: '/summer.jpg'
+  },
+  {
+    title: 'Hackathon Achievement',
+    issuer: 'Event Organizer',
     date: '2024',
-    link: '#',
+    link: '/hackathon.jpg',
+    image: '/hackathon.jpg'
   }
 ];
 
@@ -29,7 +38,7 @@ const Certifications = () => {
     <section id="certifications" className="py-24">
       <SectionHeading title="Certifications" subtitle="My achievements" />
 
-      <div className="grid md:grid-cols-3 gap-8 mt-16 max-w-6xl mx-auto px-4">
+      <div className="flex overflow-x-auto snap-x snap-mandatory gap-6 md:gap-8 mt-16 max-w-6xl mx-auto px-4 pb-12 w-full">
         {certifications.map((cert, index) => (
           <motion.div
             key={cert.title}
@@ -37,7 +46,7 @@ const Certifications = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
-            className="glass-card rounded-2xl p-8 relative overflow-hidden group hover:-translate-y-2 transition-transform duration-300"
+            className="w-[85vw] md:w-auto md:min-w-[380px] flex-shrink-0 snap-center glass-card rounded-2xl p-8 relative overflow-hidden group hover:-translate-y-2 transition-transform duration-300"
           >
             <div className="absolute top-0 right-0 w-32 h-32 bg-[var(--color-primary)] rounded-bl-[100px] opacity-10 group-hover:opacity-20 transition-opacity duration-300 pointer-events-none"></div>
 
