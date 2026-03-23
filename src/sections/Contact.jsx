@@ -47,8 +47,8 @@ const Contact = () => {
               </div>
               <div>
                 <p className="text-sm text-[var(--text-muted)] uppercase tracking-wider font-bold">Call me at</p>
-                <a href="tel:+1234567890" className="text-lg font-medium text-[var(--text-color)] hover:text-[var(--color-primary)] transition-colors">
-                  +91 9914607527j
+                <a href="tel:+919914607527" className="text-lg font-medium text-[var(--text-color)] hover:text-[var(--color-primary)] transition-colors">
+                  9914607527
                 </a>
               </div>
             </div>
