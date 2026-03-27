@@ -8,7 +8,7 @@ const projects = [
     description: 'A beautifully designed, feature-rich desktop music player built using Java Swing. It features robust playlist management, playback controls, and a modern aesthetic uncommon in standard Swing applications.',
     image: 'https://images.unsplash.com/photo-1611339555312-e607c8352fd7?auto=format&fit=crop&w=800&q=80',
     tags: ['Java', 'Swing', 'MVC Architecture', 'Audio Processing'],
-    github: 'https://github.com/souravthakur',
+    github: 'https://github.com/souravthakur99/musicapp',
     demo: null,
   },
   {
@@ -16,7 +16,7 @@ const projects = [
     description: 'A comprehensive vehicle tracking solution that provides real-time location monitoring. Built with a scalable backend and an intuitive frontend map interface to track fleets and individual assets efficiently.',
     image: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80',
     tags: ['React', 'Spring Boot', 'MySQL', 'Google Maps API'],
-    github: 'https://github.com/souravthakur',
+    github: 'https://github.com/souravthakur99/Real-time-vehicle-tracking',
     demo: 'https://example.com',
   },
   {
@@ -24,7 +24,7 @@ const projects = [
     description: 'A classic, interactive 2D Ping Pong game developed entirely from scratch. It features real-time physics collision detection, responsive keyboard event handling for dual players, and a custom rendering loop for fluid gameplay physics.',
     image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80',
     tags: ['Java', 'Swing', 'GUI', 'AWT'],
-    github: 'https://github.com/souravthakur',
+    github: 'https://github.com/souravthakur99/pingpong',
     demo: null,
   }
 ];
